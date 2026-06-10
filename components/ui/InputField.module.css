@@ -1,0 +1,68 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.label {
+  color: var(--color-text-gray);
+  font-family: var(--font-lexend);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 25px;
+}
+
+.inputContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 15.5px 20px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  transition: border-color var(--transition-fast), border-width var(--transition-fast);
+}
+
+.inputContainer.focused {
+  border: 2px solid var(--color-primary-light);
+  padding: 14.5px 19px; /* compenser le border plus épais */
+}
+
+.inputContainer.hasError {
+  border-color: var(--color-error);
+}
+
+.input {
+  flex: 1;
+  color: var(--color-primary-dark);
+  font-family: var(--font-lexend);
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 25px;
+  width: 100%;
+}
+
+.input::placeholder {
+  color: var(--color-border);
+}
+
+.toggleButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-border);
+  transition: color var(--transition-fast);
+  padding: 0;
+}
+
+.toggleButton:hover {
+  color: var(--color-text-gray);
+}
+
+.errorMessage {
+  color: var(--color-error);
+  font-family: var(--font-lexend);
+  font-weight: 400;
+  font-size: 14px;
+}

@@ -1,0 +1,51 @@
+.banner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 15.5px 20px;
+  background: var(--color-error-bg);
+  border-left: 4px solid var(--color-error-border);
+  border-radius: var(--radius-md);
+}
+
+.icon {
+  color: var(--color-error);
+  flex-shrink: 0;
+  display: flex;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.title {
+  color: var(--color-error);
+  font-family: var(--font-inter);
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.message {
+  color: rgba(186, 26, 26, 0.7);
+  font-family: var(--font-inter);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.closeButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-error);
+  transition: color var(--transition-fast);
+  padding: 0;
+}
+
+.closeButton:hover {
+  color: rgba(186, 26, 26, 0.8);
+}
