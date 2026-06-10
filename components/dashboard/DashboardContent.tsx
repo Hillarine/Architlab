@@ -1,105 +1,11 @@
 "use client";
 
-import { Project, ActivityItem } from "@/types/project";
+import { Project, ActivityItem, projects } from "@/types/project";
 import ActivityFeed from "./ActivityFeed";
 import ProjectsTable from "./ProjectsTable";
 import QuickActions from "./QuickActions";
 import StatCard from "./StatCard";
 import WelcomeBanner from "./WelcomeBanner";
-
-// Mock data
-const mockProjects: Project[] = [
-  {
-    id: "1",
-    name: "Résidence Belle-Vue",
-    phase: "design",
-    status: "active",
-    lastModified: "2h ago",
-    filesCount: 42,
-    color: "#10B981",
-  },
-  {
-    id: "2",
-    name: "Résidence Belle-Vue",
-    phase: "design",
-    status: "active",
-    lastModified: "2h ago",
-    filesCount: 42,
-    color: "#10B981",
-  },
-  {
-    id: "3",
-    name: "Résidence Belle-Vue",
-    phase: "design",
-    status: "active",
-    lastModified: "2h ago",
-    filesCount: 42,
-    color: "#10B981",
-  },
-  {
-    id: "4",
-    name: "Parking Centre-Ville",
-    phase: "review",
-    status: "paused",
-    lastModified: "3 jours",
-    filesCount: 96,
-    color: "#F59E0B",
-  },
-  {
-    id: "5",
-    name: "Extension Mairie",
-    phase: "concept",
-    status: "completed",
-    lastModified: "Hier",
-    filesCount: 18,
-    color: "#3B82F6",
-  },
-  {
-    id: "6",
-    name: "Extension Mairie",
-    phase: "concept",
-    status: "completed",
-    lastModified: "Hier",
-    filesCount: 18,
-    color: "#3B82F6",
-  },
-  {
-    id: "7",
-    name: "Extension Mairie",
-    phase: "concept",
-    status: "completed",
-    lastModified: "Hier",
-    filesCount: 18,
-    color: "#3B82F6",
-  },
-  {
-    id: "8",
-    name: "Parking Centre-Ville",
-    phase: "review",
-    status: "paused",
-    lastModified: "3 jours",
-    filesCount: 96,
-    color: "#F59E0B",
-  },
-  {
-    id: "9",
-    name: "Extension Mairie",
-    phase: "concept",
-    status: "completed",
-    lastModified: "Hier",
-    filesCount: 18,
-    color: "#3B82F6",
-  },
-  {
-    id: "10",
-    name: "Parking Centre-Ville",
-    phase: "review",
-    status: "paused",
-    lastModified: "3 jours",
-    filesCount: 96,
-    color: "#F59E0B",
-  },
-];
 
 const mockActivities: ActivityItem[] = [
   {
@@ -168,7 +74,7 @@ export default function DashboardContent() {
 
       <div className="contentGrid">
         <ProjectsTable
-          projects={mockProjects}
+          projects={projects}
           onViewAll={() => console.log("View all")}
         />
 

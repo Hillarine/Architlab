@@ -58,6 +58,7 @@ export default function WelcomeBanner({
           font-family: var(--font-lexend);
           font-weight: 600;
           line-height: 1.3;
+
         }
 
         .breadcrumb {
@@ -82,16 +83,16 @@ export default function WelcomeBanner({
 
         .welcomeTitle {
           color: #00366B;
-          font-size: 36px;
+          font-size: 24px;
           font-family: var(--font-lexend);
-          font-weight: 800;
+          font-weight: 700;
           line-height: 40px;
           letter-spacing: -0.9px;
         }
 
         .welcomeSubtitle {
           color: #424750;
-          font-size: 16px;
+          font-size: 14px;
           font-family: var(--font-lexend);
           font-weight: 300;
           line-height: 24px;
